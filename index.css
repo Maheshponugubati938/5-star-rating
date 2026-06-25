@@ -1,0 +1,40 @@
+.star-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 200px;
+    left: 550px;
+    border: 2px solid black;
+    width: 190px;
+    gap: 5px;
+    border-radius: 5px;
+    background-color: teal;
+    padding: 10px;
+    font-size: x-large;
+}
+body{
+    height: 100vh;
+}
+/* .star:hover{
+    color: yellow;
+} */
+.rating-count{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 9px;
+}
+.active-rating{
+    color: lightslategray;
+    font-size: x-large;
+}
+
+.temp{
+    color: yellow;
+}
+.tempRemove{
+    color: "";
+}
